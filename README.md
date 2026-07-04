@@ -4,7 +4,7 @@ A tiny playground repo for practicing the GitHub pull request workflow.
 
 ## What is this?
 
-This repo exsits so you can practice cloning, branching, commiting changes,
+This repo exists so you can practice cloning, branching, committing changes,
 and opening your first pull request on GitHub.
 
 ## Getting Started
